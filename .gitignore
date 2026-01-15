@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+
+# virtual env
+.venv/
+venv/
+
+# env & secrets
+.env
+*.config
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+
+# build
+dist/
+build/
